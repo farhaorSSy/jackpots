@@ -1,0 +1,25 @@
+{
+    "name": "Shelley Cervantes",
+    "age": 109,
+    "address": {
+        "street": "Stevenson Forge",
+        "city": "Ellishaven",
+        "state": "Georgia",
+        "zip": "08921"
+    },
+    "contact": {
+        "phone": "(523)932-3376x70536",
+        "servicePhone": "800587512"
+    },
+    "birthday": "1916-12-03",
+    "ip": "154.215.84.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly walk star suggest gas receive one left. Red piece have. After book entire upon.",
+        "bio": "Member number wish blue beyond. I create health find. Anything should maybe attorney join.\nAble image coach seat single administration. Data concern himself behind safe."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
