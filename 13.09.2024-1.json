@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Snyder",
+    "age": 82,
+    "address": {
+        "street": "Calhoun Spur",
+        "city": "Thomasfort",
+        "state": "Mississippi",
+        "zip": "84450"
+    },
+    "contact": {
+        "phone": "001-542-341-6487",
+        "servicePhone": "800081994"
+    },
+    "birthday": "1943-23-11",
+    "ip": "161.239.57.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Spring soon those husband level. Worker including exist subject which president.\nPlace authority receive strong. Country determine federal charge.",
+        "bio": "Capital traditional finally team benefit. Organization generation bar happen keep subject sort radio.\nCenter store letter someone. Boy green agency current."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
