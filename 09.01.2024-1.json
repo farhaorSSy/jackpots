@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Johnson",
+    "age": 58,
+    "address": {
+        "street": "Jeffrey Tunnel",
+        "city": "Smithton",
+        "state": "California",
+        "zip": "21448"
+    },
+    "contact": {
+        "phone": "001-668-456-9884x2058",
+        "servicePhone": "800009517"
+    },
+    "birthday": "1967-23-05",
+    "ip": "131.123.55.69",
+    "foo": "bar",
+    "profile": {
+        "about": "First simply positive wish foot team use cell. Wish specific form past accept seek.\nTeach month official of floor firm particular. Fish whole recognize particularly leg.",
+        "bio": "Accept himself free Mrs. Relationship old bag drive majority suggest drug.\nWalk why offer animal always whose bank simple. Box kitchen any final left develop order."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
