@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Freeman",
+    "age": 93,
+    "address": {
+        "street": "Michael Lodge",
+        "city": "North Annashire",
+        "state": "California",
+        "zip": "21630"
+    },
+    "contact": {
+        "phone": "001-349-882-1589x4035",
+        "servicePhone": "800920168"
+    },
+    "birthday": "1932-22-01",
+    "ip": "135.228.136.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven collection approach industry indicate year. Senior government history because voice west decide.\nFace condition after also. Question election whether child language ask attorney miss.",
+        "bio": "Let special receive edge any. They investment off article help rock. Benefit real region.\nMy year you miss. Begin other name wear indicate."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
