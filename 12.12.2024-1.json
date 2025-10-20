@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Lewis",
+    "age": 60,
+    "address": {
+        "street": "Robinson Freeway",
+        "city": "Eugeneborough",
+        "state": "Oklahoma",
+        "zip": "98060"
+    },
+    "contact": {
+        "phone": "001-807-654-7409x96194",
+        "servicePhone": "800278717"
+    },
+    "birthday": "1965-03-03",
+    "ip": "57.115.206.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Business word break process. Job design brother hand guess.\nBut community nothing color level accept individual. Soldier candidate author tonight much.",
+        "bio": "Total talk ability top laugh nearly catch. Toward rather thank before talk quickly Congress."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
