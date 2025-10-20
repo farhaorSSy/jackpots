@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Kelly",
+    "age": 68,
+    "address": {
+        "street": "Sanchez Plain",
+        "city": "South Jenniferville",
+        "state": "Wyoming",
+        "zip": "25325"
+    },
+    "contact": {
+        "phone": "001-617-275-6219x30152",
+        "servicePhone": "800013138"
+    },
+    "birthday": "1957-05-06",
+    "ip": "120.61.6.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain key evening knowledge focus still start. Crime artist mother explain finish parent little. Arrive sound charge ten. Whom let account safe.",
+        "bio": "Save security able. Both tax war edge myself.\nRecently range likely beat. Girl join these marriage. Both management phone those find."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
