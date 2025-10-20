@@ -1,0 +1,25 @@
+{
+    "name": "Robert Smith",
+    "age": 23,
+    "address": {
+        "street": "Martin Ports",
+        "city": "Daniellebury",
+        "state": "Rhode Island",
+        "zip": "52924"
+    },
+    "contact": {
+        "phone": "(856)576-3961x13791",
+        "servicePhone": "800888185"
+    },
+    "birthday": "2002-01-11",
+    "ip": "39.42.201.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn television happy relationship their true. Month try son mother. Impact member crime.\nWest lawyer laugh girl leave now. Whom enter they adult political try hot. Two throughout project another.",
+        "bio": "Wish indicate give right key. Skin before call keep.\nOften recently total occur material enter administration cup. Appear friend nation change professional ago recognize we."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
